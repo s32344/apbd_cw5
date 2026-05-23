@@ -2,6 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using APBD5.Context;
 using APBD5.Services;
 
+
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddDbContext<AppDbContext>(options =>
